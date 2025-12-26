@@ -1,0 +1,1640 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Salon Professional | East Delhi Best Parlour for Women & Girls</title>
+  <meta name="description" content="My Salon Professional is East Delhi's best parlour for bridal makeup, hair, skin and nails. Soft glam, hygienic setup, and friendly artists. Book your slot now." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN v4 -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <style>
+    :root {
+      color-scheme: light;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Poppins', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: radial-gradient(circle at top left, #ffe4f0 0, #ffffff 45%, #ffe4f0 90%);
+    }
+
+    /* Custom animations */
+    @keyframes fade-in-up {
+      0% {
+        opacity: 0;
+        transform: translateY(18px) scale(0.98);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    .animate-fade-in-up {
+      animation: fade-in-up 0.7s ease-out forwards;
+    }
+
+    /* Hero slider */
+    .hero-slide {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      transition: opacity 0.7s ease-in-out, transform 0.7s ease-in-out;
+      transform: scale(1.02);
+    }
+
+    .hero-slide.active {
+      opacity: 1;
+      transform: scale(1);
+      z-index: 10;
+    }
+
+    .hero-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 999px;
+      background-color: rgba(248, 113, 151, 0.3);
+      transition: background-color 0.3s ease, transform 0.3s ease;
+    }
+
+    .hero-dot.active {
+      background-color: #f472b6;
+      transform: scale(1.15);
+    }
+
+    /* Blossom shapes */
+    .blossom-pill {
+      background: radial-gradient(circle at 0 0, rgba(244, 114, 182, 0.28), transparent 55%),
+                  radial-gradient(circle at 100% 100%, rgba(251, 113, 133, 0.22), transparent 60%),
+                  rgba(255, 255, 255, 0.9);
+      backdrop-filter: blur(18px);
+    }
+
+    /* Floating WhatsApp */
+    .whatsapp-fab {
+      position: fixed;
+      right: 1.25rem;
+      bottom: 1.5rem;
+      z-index: 50;
+      box-shadow: 0 18px 45px rgba(0, 0, 0, 0.22);
+    }
+
+    /* Custom scrollbar (subtle) */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: #ffe4f0;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: #fb7185;
+      border-radius: 999px;
+    }
+
+    /* Mobile menu overlay */
+    .mobile-menu-open {
+      overflow: hidden;
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-rose-50/60 text-slate-900">
+  <!-- Page wrapper -->
+  <div class="relative min-h-screen">
+    <!-- Soft background accents -->
+    <div class="pointer-events-none fixed inset-0 -z-10 overflow-hidden">
+      <div class="absolute -top-24 -right-10 h-64 w-64 rounded-full bg-rose-200/40 blur-3xl"></div>
+      <div class="absolute top-40 -left-24 h-72 w-72 rounded-full bg-pink-100/60 blur-3xl"></div>
+      <div class="absolute bottom-0 right-10 h-64 w-64 rounded-full bg-rose-100/60 blur-3xl"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="sticky top-0 z-40 border-b border-rose-100/60 bg-rose-50/80 backdrop-blur-xl">
+      <!-- Top bar -->
+      <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-2 text-xs text-rose-700">
+        <div class="flex items-center gap-3">
+          <span class="hidden sm:inline-flex items-center gap-1">
+            <span class="inline-block h-1.5 w-1.5 rounded-full bg-emerald-500"></span>
+            <span>Open today • 10:00 AM – 8:00 PM</span>
+          </span>
+          <span class="hidden sm:inline-block h-3 w-px bg-rose-200"></span>
+          <span>Call / WhatsApp: <a href="tel:+918800223215" class="font-semibold text-rose-700 hover:text-rose-900">+91 88002 23215</a></span>
+        </div>
+        <div class="hidden gap-3 sm:flex">
+          <span class="rounded-full bg-rose-100 px-3 py-1 font-medium text-rose-700">Trusted by East Delhi brides</span>
+        </div>
+      </div>
+
+      <!-- Main nav -->
+      <div class="mx-auto flex max-w-6xl items-center justify-between px-4 pb-3 pt-2">
+        <!-- Logo -->
+        <a href="#home" class="flex items-center gap-2">
+          <div class="flex h-9 w-9 items-center justify-center rounded-2xl bg-gradient-to-br from-rose-500 to-pink-400 text-sm font-semibold text-white shadow-lg shadow-rose-300/50">
+            MS
+          </div>
+          <div class="leading-tight">
+            <div class="font-semibold text-slate-900">My Salon Professional</div>
+            <div class="text-[11px] font-medium uppercase tracking-wide text-rose-500">East Delhi • Ladies Beauty Parlour</div>
+          </div>
+        </a>
+
+        <!-- Desktop nav -->
+        <nav class="hidden items-center gap-6 text-sm font-medium text-slate-700 md:flex">
+          <a href="#home" class="hover:text-rose-500">Home</a>
+          <a href="#about" class="hover:text-rose-500">About</a>
+          <a href="#services" class="hover:text-rose-500">Services</a>
+          <a href="#bridal-makeup" class="hover:text-rose-500">Bridal</a>
+          <a href="#hair-styling" class="hover:text-rose-500">Hair</a>
+          <a href="#skin-facials" class="hover:text-rose-500">Skin</a>
+          <a href="#nails-spa" class="hover:text-rose-500">Nails</a>
+          <a href="#testimonials" class="hover:text-rose-500">Testimonials</a>
+          <a href="#contact" class="hover:text-rose-500">Contact</a>
+          <a href="#blog" class="hover:text-rose-500">Blog Ideas</a>
+        </nav>
+
+        <!-- Desktop CTA -->
+        <div class="hidden items-center gap-3 md:flex">
+          <a href="https://wa.me/918800223215?text=Hi%20My%20Salon%20Professional%2C%20I%20want%20to%20book%20an%20appointment" target="_blank" class="inline-flex items-center gap-2 rounded-full bg-emerald-500 px-4 py-2 text-xs font-semibold text-white shadow-md shadow-emerald-400/40 hover:bg-emerald-600">
+            <span>
+              <!-- WhatsApp icon -->
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="h-4 w-4 fill-current">
+                <path d="M20.52 3.48A11.78 11.78 0 0 0 12.04 0C5.74 0 .6 5.14.6 11.44c0 2.01.53 3.97 1.53 5.7L0 24l6.05-2.02a11.4 11.4 0 0 0 5.98 1.64h.01c6.3 0 11.44-5.14 11.44-11.44 0-3.05-1.19-5.92-3.46-8.1zM12.04 21.3a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.59 1.2 1.17-3.5-.24-.36a9.87 9.87 0 0 1-1.53-5.31c0-5.45 4.44-9.9 9.9-9.9 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.9 6.99c0 5.45-4.44 9.9-9.9 9.9zm5.44-7.4c-.3-.15-1.77-.87-2.05-.97-.28-.1-.48-.15-.68.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.47-.89-.79-1.5-1.77-1.68-2.07-.18-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.38-.03-.53-.08-.15-.68-1.63-.93-2.24-.24-.57-.48-.49-.68-.5h-.58c-.2 0-.53.08-.8.38-.27.3-1.05 1.02-1.05 2.48 0 1.46 1.08 2.87 1.23 3.07.15.2 2.13 3.26 5.16 4.57.72.31 1.28.5 1.72.64.72.23 1.38.2 1.9.12.58-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z" />
+              </svg>
+            </span>
+            <span>Book on WhatsApp</span>
+          </a>
+        </div>
+
+        <!-- Mobile menu button (three dots) -->
+        <button id="menu-btn" class="relative flex h-9 w-9 items-center justify-center rounded-full bg-white/70 text-rose-700 shadow-sm shadow-rose-200 outline-none ring-0 md:hidden" aria-label="Open menu">
+          <span class="flex flex-col items-center justify-between h-5">
+            <span class="h-1 w-1 rounded-full bg-rose-600"></span>
+            <span class="h-1 w-1 rounded-full bg-rose-500"></span>
+            <span class="h-1 w-1 rounded-full bg-rose-400"></span>
+          </span>
+        </button>
+      </div>
+
+      <!-- Mobile menu overlay -->
+      <div id="mobile-menu" class="fixed inset-0 z-40 hidden bg-black/30 md:hidden">
+        <div class="absolute right-0 top-0 h-full w-72 max-w-full bg-rose-50/95 shadow-xl backdrop-blur-xl">
+          <div class="flex items-center justify-between px-4 pb-3 pt-4">
+            <div class="flex items-center gap-2">
+              <div class="flex h-8 w-8 items-center justify-center rounded-2xl bg-gradient-to-br from-rose-500 to-pink-400 text-xs font-semibold text-white shadow-md">
+                MS
+              </div>
+              <div class="leading-tight">
+                <div class="text-sm font-semibold text-slate-900">My Salon Professional</div>
+                <div class="text-[10px] font-medium uppercase tracking-wide text-rose-500">East Delhi</div>
+              </div>
+            </div>
+            <button id="menu-close" class="flex h-8 w-8 items-center justify-center rounded-full bg-white text-rose-700 shadow outline-none" aria-label="Close menu">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="h-4 w-4">
+                <path d="M6.225 4.811 4.81 6.225 10.586 12l-5.775 5.775 1.414 1.414L12 13.414l5.775 5.775 1.414-1.414L13.414 12l5.775-5.775-1.414-1.414L12 10.586z" fill="currentColor" />
+              </svg>
+            </button>
+          </div>
+          <nav class="mt-2 space-y-1 px-4 text-sm font-medium text-slate-800">
+            <a href="#home" class="block rounded-xl px-3 py-2 hover:bg-rose-100">Home</a>
+            <a href="#about" class="block rounded-xl px-3 py-2 hover:bg-rose-100">About Us</a>
+            <a href="#services" class="block rounded-xl px-3 py-2 hover:bg-rose-100">All Services</a>
+            <a href="#bridal-makeup" class="block rounded-xl px-3 py-2 hover:bg-rose-100">Bridal Makeup</a>
+            <a href="#hair-styling" class="block rounded-xl px-3 py-2 hover:bg-rose-100">Hair & Styling</a>
+            <a href="#skin-facials" class="block rounded-xl px-3 py-2 hover:bg-rose-100">Skin & Facials</a>
+            <a href="#nails-spa" class="block rounded-xl px-3 py-2 hover:bg-rose-100">Nails & Spa</a>
+            <a href="#testimonials" class="block rounded-xl px-3 py-2 hover:bg-rose-100">Testimonials</a>
+            <a href="#reviews-page" class="block rounded-xl px-3 py-2 hover:bg-rose-100">More Reviews</a>
+            <a href="#contact" class="block rounded-xl px-3 py-2 hover:bg-rose-100">Contact</a>
+            <a href="#blog" class="block rounded-xl px-3 py-2 hover:bg-rose-100">Blog Ideas</a>
+          </nav>
+          <div class="mt-4 border-t border-rose-100 px-4 pt-3">
+            <a href="https://wa.me/918800223215?text=Hi%20My%20Salon%20Professional%2C%20I%20want%20to%20book%20an%20appointment" target="_blank" class="flex items-center justify-center gap-2 rounded-full bg-emerald-500 px-4 py-2 text-xs font-semibold text-white shadow-md shadow-emerald-400/40">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="h-4 w-4 fill-current">
+                <path d="M20.52 3.48A11.78 11.78 0 0 0 12.04 0C5.74 0 .6 5.14.6 11.44c0 2.01.53 3.97 1.53 5.7L0 24l6.05-2.02a11.4 11.4 0 0 0 5.98 1.64h.01c6.3 0 11.44-5.14 11.44-11.44 0-3.05-1.19-5.92-3.46-8.1zM12.04 21.3a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.59 1.2 1.17-3.5-.24-.36a9.87 9.87 0 0 1-1.53-5.31c0-5.45 4.44-9.9 9.9-9.9 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.9 6.99c0 5.45-4.44 9.9-9.9 9.9zm5.44-7.4c-.3-.15-1.77-.87-2.05-.97-.28-.1-.48-.15-.68.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.47-.89-.79-1.5-1.77-1.68-2.07-.18-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.38-.03-.53-.08-.15-.68-1.63-.93-2.24-.24-.57-.48-.49-.68-.5h-.58c-.2 0-.53.08-.8.38-.27.3-1.05 1.02-1.05 2.48 0 1.46 1.08 2.87 1.23 3.07.15.2 2.13 3.26 5.16 4.57.72.31 1.28.5 1.72.64.72.23 1.38.2 1.9.12.58-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z" />
+              </svg>
+              <span>Chat on WhatsApp</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="mx-auto max-w-6xl px-4 pb-20 pt-10">
+      <!-- HERO / HOME -->
+      <section id="home" class="grid gap-10 md:grid-cols-[1.15fr,1fr] md:items-center" data-animate>
+        <div class="space-y-6">
+          <div class="inline-flex items-center gap-2 rounded-full bg-rose-100 px-3 py-1 text-[11px] font-medium uppercase tracking-wide text-rose-600">
+            <span class="inline-block h-1.5 w-1.5 rounded-full bg-emerald-500"></span>
+            <span>Soft glam studio • East Delhi best parlour vibes</span>
+          </div>
+          <div class="space-y-4">
+            <h1 class="font-heading text-3xl font-semibold leading-tight text-slate-900 sm:text-4xl md:text-[2.6rem]" style="font-family: 'Playfair Display', serif;">
+              Soft, Indian Beauty Looks
+              <span class="block text-rose-500">at My Salon Professional</span>
+            </h1>
+            <p class="max-w-xl text-sm text-slate-700 sm:text-base">
+              From first college fresher party to your big shaadi day – we create soft, modern, Indian-friendly looks that feel as good as they look. No overdone makeup, no harsh lights, just glow.
+            </p>
+            <p class="max-w-lg text-sm text-slate-700 sm:text-base">
+              Girls and women across East Delhi call us their <strong>go-to, East Delhi best parlour</strong> for bridal makeup, hair, skin and nails – because we listen, customise and care.
+            </p>
+          </div>
+          <div class="flex flex-wrap items-center gap-3">
+            <a href="https://wa.me/918800223215?text=Hi%20My%20Salon%20Professional%2C%20I%20want%20to%20book%20an%20appointment" target="_blank" class="inline-flex items-center gap-2 rounded-full bg-rose-500 px-6 py-2.5 text-sm font-semibold text-white shadow-lg shadow-rose-300/60 hover:bg-rose-600">
+              <span>Book Appointment Now</span>
+            </a>
+            <a href="#services" class="inline-flex items-center gap-2 rounded-full border border-rose-200 bg-white/70 px-5 py-2.5 text-xs font-semibold text-rose-600 hover:border-rose-300 hover:bg-rose-50">
+              <span>View All Services</span>
+            </a>
+          </div>
+          <div class="grid gap-3 text-xs text-slate-700 sm:grid-cols-3">
+            <div class="blossom-pill rounded-2xl px-3 py-3 shadow-sm">
+              <div class="text-[11px] font-semibold uppercase tracking-wide text-rose-500">Years of Trust</div>
+              <div class="mt-1 text-lg font-semibold text-slate-900">10+ years</div>
+              <p class="mt-1 text-[11px] text-slate-600">Serving East Delhi girls, brides & mummas with love.</p>
+            </div>
+            <div class="blossom-pill rounded-2xl px-3 py-3 shadow-sm">
+              <div class="text-[11px] font-semibold uppercase tracking-wide text-rose-500">Hygiene First</div>
+              <div class="mt-1 text-lg font-semibold text-slate-900">Certified team</div>
+              <p class="mt-1 text-[11px] text-slate-600">Sanitised tools, disposables & skin-safe products.</p>
+            </div>
+            <div class="blossom-pill rounded-2xl px-3 py-3 shadow-sm">
+              <div class="text-[11px] font-semibold uppercase tracking-wide text-rose-500">Brides Served</div>
+              <div class="mt-1 text-lg font-semibold text-slate-900">500+ brides</div>
+              <p class="mt-1 text-[11px] text-slate-600">From intimate rokas to grand shaadis.</p>
+            </div>
+          </div>
+          <div class="rounded-2xl border border-dashed border-rose-200 bg-rose-50/80 px-4 py-3 text-xs text-rose-700">
+            <span class="font-semibold">Limited-time offer:</span> Get <span class="font-semibold">15% off</span> on your first weekday appointment before 2 PM. Mention code <span class="font-mono">EASTDELHI15</span> while booking on WhatsApp.
+          </div>
+        </div>
+
+        <!-- Hero image slider -->
+        <div class="relative h-[340px] overflow-hidden rounded-3xl bg-rose-100 shadow-xl shadow-rose-200/70 sm:h-[380px]" data-animate>
+          <div class="absolute inset-0 bg-gradient-to-br from-rose-200/60 via-rose-100/40 to-pink-100/70"></div>
+
+          <div class="relative h-full w-full">
+            <!-- Slide 1 -->
+            <div class="hero-slide active" data-hero-slide="0">
+              <img src="https://images.pexels.com/photos/3738341/pexels-photo-3738341.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Indian bride getting soft glam makeup at My Salon Professional" class="h-full w-full object-cover" loading="lazy" />
+            </div>
+            <!-- Slide 2 -->
+            <div class="hero-slide" data-hero-slide="1">
+              <img src="https://images.pexels.com/photos/3738344/pexels-photo-3738344.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Indian woman getting hair styled in East Delhi parlour" class="h-full w-full object-cover" loading="lazy" />
+            </div>
+            <!-- Slide 3 -->
+            <div class="hero-slide" data-hero-slide="2">
+              <img src="https://images.pexels.com/photos/3738338/pexels-photo-3738338.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Indian girl enjoying relaxing facial at beauty parlour" class="h-full w-full object-cover" loading="lazy" />
+            </div>
+
+            <!-- Soft overlay content -->
+            <div class="pointer-events-none absolute inset-x-4 bottom-4 flex items-end justify-between gap-4">
+              <div class="pointer-events-auto rounded-2xl bg-white/80 px-3 py-2 text-[11px] shadow-md shadow-rose-200/60">
+                <div class="font-semibold text-rose-600">Real East Delhi Moments</div>
+                <div class="mt-0.5 text-[10px] text-slate-600">Bridal, party, college & everyday looks – captured inside our cosy studio.</div>
+              </div>
+              <div class="pointer-events-auto flex flex-col items-end gap-1">
+                <div class="flex items-center gap-1">
+                  <span class="text-[10px] font-medium text-slate-700">Swipe looks</span>
+                  <div class="flex items-center gap-1" id="hero-dots">
+                    <button class="hero-dot active" data-hero-dot="0" aria-label="Slide 1"></button>
+                    <button class="hero-dot" data-hero-dot="1" aria-label="Slide 2"></button>
+                    <button class="hero-dot" data-hero-dot="2" aria-label="Slide 3"></button>
+                  </div>
+                </div>
+                <div class="flex gap-1.5">
+                  <button id="hero-prev" class="flex h-6 w-6 items-center justify-center rounded-full bg-white/80 text-[10px] text-rose-600 shadow-sm shadow-rose-100" aria-label="Previous slide">
+                    &#8249;
+                  </button>
+                  <button id="hero-next" class="flex h-6 w-6 items-center justify-center rounded-full bg-white/80 text-[10px] text-rose-600 shadow-sm shadow-rose-100" aria-label="Next slide">
+                    &#8250;
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- HOME: BENEFITS -->
+      <section class="mt-16 space-y-8" aria-labelledby="benefits-heading" data-animate>
+        <div class="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <h2 id="benefits-heading" class="text-xl font-semibold text-slate-900 sm:text-2xl">Why East Delhi Girls Love My Salon Professional</h2>
+            <p class="mt-2 max-w-2xl text-sm text-slate-700">
+              We keep everything soft, neat and stress-free – from the way we speak to the way we blend your foundation. You walk out feeling like yourself, just a little more glam.
+            </p>
+          </div>
+          <div class="rounded-full bg-rose-100 px-3 py-1 text-[11px] font-medium text-rose-700">
+            4.9★ average rating • Hundreds of repeat clients
+          </div>
+        </div>
+
+        <div class="grid gap-5 md:grid-cols-4">
+          <div class="blossom-pill rounded-3xl p-4 shadow-sm">
+            <div class="mb-2 inline-flex h-8 w-8 items-center justify-center rounded-full bg-rose-500/10 text-rose-600">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="h-4 w-4"><path fill="currentColor" d="M12 12.713 18.293 6.42l1.414 1.415L12 15.544 4.293 7.835 5.707 6.42z"/></svg>
+            </div>
+            <h3 class="text-sm font-semibold text-slate-900">Soft, Indian Skin-Friendly Looks</h3>
+            <p class="mt-1.5 text-xs text-slate-700">
+              Shades and techniques chosen specially for Indian skin tones, humid Delhi weather and real-life lighting – not just Instagram filters.
+            </p>
+          </div>
+          <div class="blossom-pill rounded-3xl p-4 shadow-sm">
+            <div class="mb-2 inline-flex h-8 w-8 items-center justify-center rounded-full bg-rose-500/10 text-rose-600">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="h-4 w-4"><path fill="currentColor" d="M12 2 1 21h22L12 2zm0 4.84L18.93 19H5.07L12 6.84z"/></svg>
+            </div>
+            <h3 class="text-sm font-semibold text-slate-900">Hygiene & Comfort First</h3>
+            <p class="mt-1.5 text-xs text-slate-700">
+              Fresh towels, disinfected tools and skin-tested products. Private, women-only environment so you can truly relax.
+            </p>
+          </div>
+          <div class="blossom-pill rounded-3xl p-4 shadow-sm">
+            <div class="mb-2 inline-flex h-8 w-8 items-center justify-center rounded-full bg-rose-500/10 text-rose-600">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="h-4 w-4"><path fill="currentColor" d="M12 1 3 5v6c0 5.25 3.438 10.188 9 12 5.563-1.813 9-6.75 9-12V5l-9-4zm0 2.18L19 6.09v4.91c0 4.28-2.797 8.614-7 10.234-4.203-1.62-7-5.955-7-10.235V6.09l7-2.91z"/></svg>
+            </div>
+            <h3 class="text-sm font-semibold text-slate-900">On-Time, Zero Drama</h3>
+            <p class="mt-1.5 text-xs text-slate-700">
+              Clear slot timings, bridal trial options and backup artists for big days – so you never have to panic about running late.
+            </p>
+          </div>
+          <div class="blossom-pill rounded-3xl p-4 shadow-sm">
+            <div class="mb-2 inline-flex h-8 w-8 items-center justify-center rounded-full bg-rose-500/10 text-rose-600">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="h-4 w-4"><path fill="currentColor" d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3A5.5 5.5 0 0 1 12 5.09 5.5 5.5 0 0 1 16.5 3C19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+            </div>
+            <h3 class="text-sm font-semibold text-slate-900">Warm, Non-Judgy Team</h3>
+            <p class="mt-1.5 text-xs text-slate-700">
+              Friendly artists who listen to what you like, explain every step and never push you into services you dont need.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- HOME: FEATURED SERVICES OVERVIEW -->
+      <section id="services" class="mt-16 space-y-8" aria-labelledby="services-heading" data-animate>
+        <div class="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <h2 id="services-heading" class="text-xl font-semibold text-slate-900 sm:text-2xl">All Your Salon Needs Under One Roof</h2>
+            <p class="mt-2 max-w-2xl text-sm text-slate-700">
+              My Salon Professional is a full-service ladies beauty parlour in East Delhi  from quick eyebrow clean-ups to full bridal transformations.
+            </p>
+          </div>
+          <div class="text-xs text-rose-700">
+            <span class="font-semibold">Popular this month:</span> Pre-bridal skin packages, keratin treatments, soft glam party makeup.
+          </div>
+        </div>
+
+        <div class="grid gap-5 md:grid-cols-2 lg:grid-cols-4">
+          <!-- Card: Bridal & Party Makeup -->
+          <article class="group flex flex-col rounded-3xl bg-white/80 p-4 shadow-sm shadow-rose-100 transition hover:-translate-y-1 hover:shadow-md hover:shadow-rose-200/80">
+            <div class="mb-2 flex items-center justify-between">
+              <h3 class="text-sm font-semibold text-slate-900">Bridal & Party Makeup</h3>
+              <span class="rounded-full bg-rose-100 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-rose-600">Most booked</span>
+            </div>
+            <p class="mb-3 text-xs text-slate-700">
+              From haldi and mehendi to reception, we create looks that photograph beautifully and feel light on your skin.
+            </p>
+            <ul class="mb-4 space-y-1 text-[11px] text-slate-700">
+              <li> HD & airbrush options</li>
+              <li> Hairstyling & draping included</li>
+              <li> Bridal trials available</li>
+            </ul>
+            <a href="#bridal-makeup" class="mt-auto inline-flex items-center text-[11px] font-semibold text-rose-600 group-hover:text-rose-700">
+              View bridal details
+              <span class="ml-1 text-xs"></span>
+            </a>
+          </article>
+
+          <!-- Card: Hair -->
+          <article class="group flex flex-col rounded-3xl bg-white/80 p-4 shadow-sm shadow-rose-100 transition hover:-translate-y-1 hover:shadow-md hover:shadow-rose-200/80">
+            <div class="mb-2 flex items-center justify-between">
+              <h3 class="text-sm font-semibold text-slate-900">Haircuts, Colour & Treatments</h3>
+              <span class="rounded-full bg-rose-100 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-rose-600">Trending</span>
+            </div>
+            <p class="mb-3 text-xs text-slate-700">
+              Global colour, balayage, smoothening, keratin and damage-repair rituals tailored to your hair type.
+            </p>
+            <ul class="mb-4 space-y-1 text-[11px] text-slate-700">
+              <li> Consultation before every service</li>
+              <li> Scalp-protect & after-care guidance</li>
+              <li> Special pricing for students</li>
+            </ul>
+            <a href="#hair-styling" class="mt-auto inline-flex items-center text-[11px] font-semibold text-rose-600 group-hover:text-rose-700">
+              View hair details
+            </a>
+          </article>
+
+          <!-- Card: Skin & Facials -->
+          <article class="group flex flex-col rounded-3xl bg-white/80 p-4 shadow-sm shadow-rose-100 transition hover:-translate-y-1 hover:shadow-md hover:shadow-rose-200/80">
+            <div class="mb-2 flex items-center justify-between">
+              <h3 class="text-sm font-semibold text-slate-900">Skin, Facials & Cleanups</h3>
+            </div>
+            <p class="mb-3 text-xs text-slate-700">
+              Calm, glow, de-tan and bridal radiance facials designed for Indian skin and Delhi pollution.
+            </p>
+            <ul class="mb-4 space-y-1 text-[11px] text-slate-700">
+              <li> Skin analysis before every facial</li>
+              <li> Gentle extractions & massage</li>
+              <li> Pre-bridal skin rituals</li>
+            </ul>
+            <a href="#skin-facials" class="mt-auto inline-flex items-center text-[11px] font-semibold text-rose-600 group-hover:text-rose-700">
+              View skin details
+            </a>
+          </article>
+
+          <!-- Card: Nails & Spa -->
+          <article class="group flex flex-col rounded-3xl bg-white/80 p-4 shadow-sm shadow-rose-100 transition hover:-translate-y-1 hover:shadow-md hover:shadow-rose-200/80">
+            <div class="mb-2 flex items-center justify-between">
+              <h3 class="text-sm font-semibold text-slate-900">Nails, Mani-Pedi & Spa</h3>
+            </div>
+            <p class="mb-3 text-xs text-slate-700">
+              Classic and gel manicures, nail art, relaxing pedicures and spa rituals for tired hands and feet.
+            </p>
+            <ul class="mb-4 space-y-1 text-[11px] text-slate-700">
+              <li> Long-lasting gel polish</li>
+              <li> Hygienic, single-use kits</li>
+              <li> Fun nail art for every mood</li>
+            </ul>
+            <a href="#nails-spa" class="mt-auto inline-flex items-center text-[11px] font-semibold text-rose-600 group-hover:text-rose-700">
+              View nail details
+            </a>
+          </article>
+        </div>
+
+        <div class="mt-4 text-[11px] text-slate-600">
+          Also available: waxing ( Rica & chocolate ), threading, bleach, head massage, sari draping and complete pre-bridal packages. Ask on WhatsApp for the latest combos and pricing.
+        </div>
+
+        <!-- SEO meta for Home -->
+        <div class="mt-6 rounded-2xl border border-dashed border-rose-200 bg-rose-50/70 p-4 text-[11px] text-slate-600">
+          <div class="font-semibold text-rose-600">Homepage SEO Meta (for a multi-page setup)</div>
+          <p class="mt-1"><span class="font-semibold">Meta Title:</span> My Salon Professional | East Delhi Best Parlour for Women & Girls</p>
+          <p class="mt-1"><span class="font-semibold">Meta Description:</span> My Salon Professional is East Delhis best parlour for bridal makeup, hair, skin and nails. Warm artists, hygienic setup and soft, modern Indian looks. Book your slot today.</p>
+        </div>
+      </section>
+
+      <!-- HOMEPAGE TESTIMONIAL PREVIEW -->
+      <section id="testimonials" class="mt-16 space-y-6" aria-labelledby="testimonials-heading" data-animate>
+        <div class="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <h2 id="testimonials-heading" class="text-xl font-semibold text-slate-900 sm:text-2xl">What Our Clients Say</h2>
+            <p class="mt-2 max-w-2xl text-sm text-slate-700">
+              Real feedback from East Delhi brides, students and working professionals who trust us for their big and small days.
+            </p>
+          </div>
+          <a href="#reviews-page" class="text-xs font-semibold text-rose-600 hover:text-rose-700">View 8+ detailed reviews </a>
+        </div>
+
+        <div class="grid gap-4 md:grid-cols-3">
+          <!-- Testimonial 1 -->
+          <article class="flex flex-col rounded-3xl bg-white/90 p-4 shadow-sm shadow-rose-100">
+            <div class="mb-3 flex items-center gap-3">
+              <img src="https://images.pexels.com/photos/3760852/pexels-photo-3760852.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Indian woman after bridal makeup" class="h-10 w-10 rounded-full object-cover" loading="lazy" />
+              <div>
+                <div class="text-xs font-semibold text-slate-900">Priya Arora</div>
+                <div class="text-[10px] text-slate-600">Bridal + Reception Makeup</div>
+              </div>
+              <div class="ml-auto rounded-full bg-amber-50 px-2 py-0.5 text-[10px] font-semibold text-amber-700">5.0 ★</div>
+            </div>
+            <p class="text-xs text-slate-700">
+              "Shaadi ke din ka makeup sabse zyada tension deta hai, but inhone itna patiently mera look plan kiya. Makeup bilkul heavy nahi tha, par photos mein full glow. Sab relatives pooch rahe the ki parlour kahan hai East Delhi mein."
+            </p>
+          </article>
+
+          <!-- Testimonial 2 -->
+          <article class="flex flex-col rounded-3xl bg-white/90 p-4 shadow-sm shadow-rose-100">
+            <div class="mb-3 flex items-center gap-3">
+              <img src="https://images.pexels.com/photos/415829/pexels-photo-415829.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Indian college girl with hairstyle" class="h-10 w-10 rounded-full object-cover" loading="lazy" />
+              <div>
+                <div class="text-xs font-semibold text-slate-900">Simran Kaur</div>
+                <div class="text-[10px] text-slate-600">Haircut & Global Colour</div>
+              </div>
+              <div class="ml-auto rounded-full bg-amber-50 px-2 py-0.5 text-[10px] font-semibold text-amber-700">4.8 ★</div>
+            </div>
+            <p class="text-xs text-slate-700">
+              "Mujhe hamesha hair colour se darr lagta tha, but yahan pe proper consultation hua. Jo brown shade suggest kiya tha na, woh college aur office dono jagah subtle lagta hai. Sab keh rahe the, itna smooth finish, East Delhi best parlour vibes!"
+            </p>
+          </article>
+
+          <!-- Testimonial 3 -->
+          <article class="flex flex-col rounded-3xl bg-white/90 p-4 shadow-sm shadow-rose-100">
+            <div class="mb-3 flex items-center gap-3">
+              <img src="https://images.pexels.com/photos/4158292/pexels-photo-4158292.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Indian woman after facial" class="h-10 w-10 rounded-full object-cover" loading="lazy" />
+              <div>
+                <div class="text-xs font-semibold text-slate-900">Neha Gupta</div>
+                <div class="text-[10px] text-slate-600">Facial & Waxing</div>
+              </div>
+            </div>
+            <p class="text-xs text-slate-700">
+              "Salon ka ambience bahut soothing hai, light music, soft pink theme  bilkul headache free. Facial ke baad skin literally baby soft lag rahi thi. Staff bhi bohot sweet hai, bilkul judge nahi karte."
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- HOMEPAGE FAQ -->
+      <section id="faq" class="mt-16 space-y-6" aria-labelledby="faq-heading" data-animate>
+        <div class="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <h2 id="faq-heading" class="text-xl font-semibold text-slate-900 sm:text-2xl">Frequently Asked Questions</h2>
+            <p class="mt-2 max-w-2xl text-sm text-slate-700">
+              Quick answers to what most first-time visitors ask us. Still confused? Just ping us on WhatsApp and well guide you.
+            </p>
+          </div>
+        </div>
+
+        <dl class="space-y-3">
+          <div class="rounded-2xl bg-white/90 p-4 shadow-sm shadow-rose-100">
+            <dt class="text-xs font-semibold text-slate-900">Do I need to book in advance or can I walk in?</dt>
+            <dd class="mt-1.5 text-xs text-slate-700">Walk-ins are welcome for basic services, but for weekends, bridal work or hair treatments we strongly recommend pre-booking your slot so you dont have to wait.</dd>
+          </div>
+          <div class="rounded-2xl bg-white/90 p-4 shadow-sm shadow-rose-100">
+            <dt class="text-xs font-semibold text-slate-900">What products do you use for makeup and skin?</dt>
+            <dd class="mt-1.5 text-xs text-slate-700">We use a mix of trusted professional brands suited for Indian skin  including high-definition formulas for bridal looks. For facials, we choose ranges based on your skin type and concerns.</dd>
+          </div>
+          <div class="rounded-2xl bg-white/90 p-4 shadow-sm shadow-rose-100">
+            <dt class="text-xs font-semibold text-slate-900">Is there a trial available for bridal makeup?</dt>
+            <dd class="mt-1.5 text-xs text-slate-700">Yes, we offer paid bridal trials that are adjusted in your final package if you confirm with us. Trials help us lock your base, eye style and hairstyle well in advance.</dd>
+          </div>
+          <div class="rounded-2xl bg-white/90 p-4 shadow-sm shadow-rose-100">
+            <dt class="text-xs font-semibold text-slate-900">Do you offer home/venue services in East Delhi?</dt>
+            <dd class="mt-1.5 text-xs text-slate-700">For bridal and group bookings, we can send our team to your home or venue in and around East Delhi. Travel and early morning charges may apply.</dd>
+          </div>
+          <div class="rounded-2xl bg-white/90 p-4 shadow-sm shadow-rose-100">
+            <dt class="text-xs font-semibold text-slate-900">How can I know exact location and real reviews?</dt>
+            <dd class="mt-1.5 text-xs text-slate-700">Tap on the Google Maps section below or use our official Maps link. Youll see real-time photos, reviews and the full list of services as shown on Google Maps.</dd>
+          </div>
+          <div class="rounded-2xl bg-white/90 p-4 shadow-sm shadow-rose-100">
+            <dt class="text-xs font-semibold text-slate-900">What modes of payment do you accept?</dt>
+            <dd class="mt-1.5 text-xs text-slate-700">We accept UPI, major wallets, cards and cash. For bridal packages, an advance is required to block the date.</dd>
+          </div>
+        </dl>
+      </section>
+
+      <!-- ABOUT US PAGE -->
+      <section id="about" class="mt-20 space-y-8" aria-labelledby="about-heading" data-animate>
+        <div class="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <h2 id="about-heading" class="text-xl font-semibold text-slate-900 sm:text-2xl">About My Salon Professional</h2>
+            <p class="mt-2 max-w-2xl text-sm text-slate-700">
+              A cosy, women-only beauty space in East Delhi built on trust, warmth and quietly luxurious results.
+            </p>
+          </div>
+          <div class="rounded-full bg-rose-100 px-3 py-1 text-[11px] font-medium text-rose-700">
+            Over a decade of making East Delhi glow
+          </div>
+        </div>
+
+        <div class="grid gap-8 md:grid-cols-[1.2fr,0.9fr] md:items-start">
+          <div class="space-y-6">
+            <div class="space-y-2 text-sm text-slate-700">
+              <h3 class="text-sm font-semibold text-slate-900">Our Story</h3>
+              <p>
+                My Salon Professional started as a small two-chair parlour in East Delhi, created by women for women. Over the years, we grew slowly, one happy client and one glowing bride at a time.
+              </p>
+              <p>
+                Today, we are known as a <strong>trusted ladies beauty parlour in East Delhi</strong>, but our heart is still the same  warm greetings, familiar faces and artists who remember your favourite hairstyle.
+              </p>
+            </div>
+
+            <div class="grid gap-4 sm:grid-cols-2">
+              <div class="rounded-3xl bg-white/90 p-4 shadow-sm shadow-rose-100">
+                <h3 class="text-sm font-semibold text-slate-900">Our Mission</h3>
+                <p class="mt-1.5 text-xs text-slate-700">
+                  To make every girl and woman who walks into My Salon Professional feel seen, cared for and beautiful  without feeling overwhelmed or judged.
+                </p>
+              </div>
+              <div class="rounded-3xl bg-white/90 p-4 shadow-sm shadow-rose-100">
+                <h3 class="text-sm font-semibold text-slate-900">Our Values</h3>
+                <ul class="mt-1.5 space-y-1 text-xs text-slate-700">
+                  <li> Warmth over attitude</li>
+                  <li> Hygiene over shortcuts</li>
+                  <li> Listening over assumptions</li>
+                  <li> Education over hard-selling</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="rounded-3xl bg-rose-50/80 p-4 text-xs text-slate-700 shadow-sm shadow-rose-100">
+              <h3 class="text-sm font-semibold text-slate-900">Community & Milestones</h3>
+              <ul class="mt-1.5 space-y-1">
+                <li> Styled 500+ brides and countless families for functions across East Delhi.</li>
+                <li> Regularly host free self-grooming workshops for college girls nearby.</li>
+                <li> Partner with local NGOs for confidence-boosting makeovers for women re-entering the workforce.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="space-y-5">
+            <!-- Team block -->
+            <div class="rounded-3xl bg-white/90 p-4 shadow-sm shadow-rose-100">
+              <h3 class="text-sm font-semibold text-slate-900">Meet Your Beauty Team</h3>
+              <div class="mt-3 space-y-3">
+                <div class="flex items-center gap-3">
+                  <img src="https://images.pexels.com/photos/3738343/pexels-photo-3738343.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Salon owner and senior makeup artist" class="h-10 w-10 rounded-full object-cover" loading="lazy" />
+                  <div>
+                    <div class="text-xs font-semibold text-slate-900">Riya Malhotra</div>
+                    <div class="text-[11px] text-rose-600">Founder & Senior Makeup Artist</div>
+                    <p class="mt-0.5 text-[11px] text-slate-700">10+ years of experience, calm energy and a soft- glam signature style brides love.</p>
+                  </div>
+                </div>
+                <div class="flex items-center gap-3">
+                  <img src="https://images.pexels.com/photos/4158293/pexels-photo-4158293.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Senior hair artist" class="h-10 w-10 rounded-full object-cover" loading="lazy" />
+                  <div>
+                    <div class="text-xs font-semibold text-slate-900">Aditi Sharma</div>
+                    <div class="text-[11px] text-rose-600">Senior Hair Artist</div>
+                    <p class="mt-0.5 text-[11px] text-slate-700">Specialises in hair transformations, global colours and bride-friendly updos.</p>
+                  </div>
+                </div>
+                <div class="flex items-center gap-3">
+                  <img src="https://images.pexels.com/photos/3738086/pexels-photo-3738086.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Skin and nail specialist" class="h-10 w-10 rounded-full object-cover" loading="lazy" />
+                  <div>
+                    <div class="text-xs font-semibold text-slate-900">Sana Khan</div>
+                    <div class="text-[11px] text-rose-600">Skin & Nail Specialist</div>
+                    <p class="mt-0.5 text-[11px] text-slate-700">Known for gentle facials, careful waxing and fun, long-lasting nail art.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Why choose us -->
+            <div class="rounded-3xl bg-rose-50/90 p-4 text-xs text-slate-700 shadow-sm shadow-rose-100">
+              <h3 class="text-sm font-semibold text-slate-900">Why Choose My Salon Professional?</h3>
+              <ul class="mt-1.5 space-y-1">
+                <li> Women-only, friendly and judgement-free space.</li>
+                <li> Realistic suggestions based on your routine and budget.</li>
+                <li> Close to residential areas in East Delhi with easy directions on Google Maps.</li>
+                <li> Transparent prices, no surprise add-ons at the billing counter.</li>
+              </ul>
+            </div>
+
+            <!-- SEO meta for About -->
+            <div class="rounded-2xl border border-dashed border-rose-200 bg-rose-50/80 p-4 text-[11px] text-slate-600">
+              <div class="font-semibold text-rose-600">About Us SEO Meta</div>
+              <p class="mt-1"><span class="font-semibold">Meta Title:</span> About My Salon Professional | Trusted Ladies Beauty Parlour in East Delhi</p>
+              <p class="mt-1"><span class="font-semibold">Meta Description:</span> Learn how My Salon Professional became a trusted ladies beauty parlour in East Delhi with warm artists, hygienic services and a soft, modern Indian beauty approach.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- DETAILED SERVICE PAGES -->
+      <!-- Bridal Makeup Service -->
+      <section id="bridal-makeup" class="mt-20 space-y-6" aria-labelledby="bridal-heading" data-animate>
+        <div class="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <h2 id="bridal-heading" class="text-xl font-semibold text-slate-900 sm:text-2xl">Bridal & Occasion Makeup in East Delhi</h2>
+            <p class="mt-2 max-w-2xl text-sm text-slate-700">
+              Soft, timeless bridal looks that survive Delhi heat, tears of happiness and hundreds of phone cameras.
+            </p>
+          </div>
+          <a href="https://wa.me/918800223215?text=Hi%20My%20Salon%20Professional%2C%20I%20want%20to%20book%20bridal%20makeup" target="_blank" class="rounded-full bg-rose-500 px-4 py-2 text-xs font-semibold text-white shadow-sm shadow-rose-300 hover:bg-rose-600">
+            Book Bridal Slot
+          </a>
+        </div>
+
+        <div class="grid gap-8 md:grid-cols-[1.6fr,1fr] md:items-start">
+          <div class="space-y-4 text-sm text-slate-700">
+            <p>
+              Your wedding album stays with you forever. Thats why our bridal philosophy at My Salon Professional is simple: you should still look like <em>you</em>, just the most radiant version. No harsh contour lines, no greyish bases, no eyeshadow that feels too much for your comfort.
+            </p>
+            <p>
+              Our senior artists specialise in <strong>Indian bridal makeup for East Delhi brides</strong>  from soft pastels and Sikh/ Punjabi weddings to bold sangeet looks and elegant reception glam. We work with your outfits, jewellery, lighting and venue to plan the exact level of drama you want.
+            </p>
+            <p>
+              Every bridal booking includes a detailed consultation where we understand your skin, comfort level with makeup, functions, and family expectations. We also help you plan your pre-bridal facials, hair colour and nail schedule so youre not rushing last minute.
+            </p>
+
+            <div class="grid gap-4 md:grid-cols-2">
+              <div class="rounded-3xl bg-white/90 p-4 shadow-sm shadow-rose-100">
+                <h3 class="text-xs font-semibold text-slate-900">Bridal & Occasion Benefits</h3>
+                <ul class="mt-1.5 space-y-1 text-[11px] text-slate-700">
+                  <li> Camera-ready HD or airbrush base customised to your skin type.</li>
+                  <li> Waterproof, long-wear formulas so you can dance and cry freely.</li>
+                  <li> Hairstyling, basic draping and jewellery setting included in packages.</li>
+                  <li> Separate looks for engagement, mehendi, sangeet and reception.</li>
+                  <li> Option for home or venue service within East Delhi.</li>
+                </ul>
+              </div>
+              <div class="rounded-3xl bg-white/90 p-4 shadow-sm shadow-rose-100">
+                <h3 class="text-xs font-semibold text-slate-900">How the Process Works</h3>
+                <ol class="mt-1.5 list-decimal space-y-1 pl-4 text-[11px] text-slate-700">
+                  <li>We schedule a consultation (in-person or video) to understand your events and preferences.</li>
+                  <li>Optional bridal trial to lock your base shade, eye style and hairstyle.</li>
+                  <li>We share a simple prep list: skincare, hair wash timing, what to bring.</li>
+                  <li>On the day, our team arrives on time with a clean kit and sets up quickly.</li>
+                  <li>Last checks in natural and indoor light before you step out.</li>
+                </ol>
+              </div>
+            </div>
+
+            <div class="grid gap-4 md:grid-cols-2">
+              <div class="rounded-3xl bg-rose-50/90 p-4 text-[11px] text-slate-700 shadow-sm shadow-rose-100">
+                <h3 class="text-xs font-semibold text-slate-900">Packages & Pricing (Indicative)</h3>
+                <ul class="mt-1.5 space-y-1">
+                  <li><strong>Bridal HD Makeup:</strong> from ₹12,999 (includes hair & draping)</li>
+                  <li><strong>Bridal Airbrush Makeup:</strong> from ₹15,999</li>
+                  <li><strong>Engagement / Reception Makeup:</strong> from ₹6,999</li>
+                  <li><strong>Party / Guest Makeup:</strong> from ₹1,999</li>
+                </ul>
+                <p class="mt-2 text-[10px] text-slate-500">Final quote depends on dates, venue, early-morning timing and add-ons. Share your functions on WhatsApp for a customised bridal plan.</p>
+              </div>
+
+              <div class="rounded-3xl bg-white/90 p-4 text-[11px] text-slate-700 shadow-sm shadow-rose-100">
+                <h3 class="text-xs font-semibold text-slate-900">Pair With (Related Services)</h3>
+                <ul class="mt-1.5 space-y-1">
+                  <li><a href="#skin-facials" class="font-semibold text-rose-600">Pre-bridal skin & facials</a> for smooth, glowing base.</li>
+                  <li><a href="#hair-styling" class="font-semibold text-rose-600">Hair colour & treatments</a> 34 weeks before events.</li>
+                  <li><a href="#nails-spa" class="font-semibold text-rose-600">Bridal mani-pedi & nail extensions</a> 2 days before.</li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Bridal FAQs -->
+            <div class="mt-4 space-y-2">
+              <h3 class="text-xs font-semibold text-slate-900">Bridal Makeup FAQs</h3>
+              <div class="space-y-2">
+                <div class="rounded-2xl bg-white/90 p-3 text-[11px] text-slate-700 shadow-sm shadow-rose-100">
+                  <div class="font-semibold text-slate-900">How early should I book bridal makeup?</div>
+                  <p class="mt-0.5">For popular East Delhi wedding dates, book 26 months in advance. For off-season or weekday weddings, 1 months is usually fine.</p>
+                </div>
+                <div class="rounded-2xl bg-white/90 p-3 text-[11px] text-slate-700 shadow-sm shadow-rose-100">
+                  <div class="font-semibold text-slate-900">Is trial mandatory?</div>
+                  <p class="mt-0.5">Not mandatory, but highly recommended if you are unsure about your look or have sensitive skin. Trials help both of us stay relaxed on the main day.</p>
+                </div>
+                <div class="rounded-2xl bg-white/90 p-3 text-[11px] text-slate-700 shadow-sm shadow-rose-100">
+                  <div class="font-semibold text-slate-900">Can you do bridal at my home or venue?</div>
+                  <p class="mt-0.5">Yes, we offer on-location services across East Delhi and nearby areas. Travel and early/late timing charges will be added as per distance.</p>
+                </div>
+                <div class="rounded-2xl bg-white/90 p-3 text-[11px] text-slate-700 shadow-sm shadow-rose-100">
+                  <div class="font-semibold text-slate-900">What if I dont like heavy makeup?</div>
+                  <p class="mt-0.5">Soft, skin-like finishes are our speciality. We can keep everything minimal yet bridal by focusing on eyes, fresh base and glow instead of heavy layers.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-3 flex flex-wrap items-center gap-3">
+              <a href="https://wa.me/918800223215?text=Hi%20My%20Salon%20Professional%2C%20I%20want%20to%20discuss%20bridal%20makeup" target="_blank" class="rounded-full bg-rose-500 px-6 py-2 text-xs font-semibold text-white shadow-md shadow-rose-300 hover:bg-rose-600">Chat about Bridal Packages</a>
+              <a href="#contact" class="text-[11px] font-semibold text-rose-600 hover:text-rose-700">See contact & directions</a>
+            </div>
+          </div>
+
+          <div class="space-y-4">
+            <div class="overflow-hidden rounded-3xl bg-rose-100 shadow-md shadow-rose-200/80">
+              <img src="https://images.pexels.com/photos/3760843/pexels-photo-3760843.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Indian bride ready at My Salon Professional" class="h-full w-full object-cover" loading="lazy" />
+            </div>
+            <div class="rounded-3xl bg-white/90 p-4 text-[11px] text-slate-700 shadow-sm shadow-rose-100">
+              <div class="font-semibold text-rose-600">Bridal SEO Meta</div>
+              <p class="mt-1"><span class="font-semibold">Meta Title:</span> Bridal Makeup in East Delhi | My Salon Professional</p>
+              <p class="mt-1"><span class="font-semibold">Meta Description:</span> Book soft, long-lasting bridal and party makeup at My Salon Professional, East Delhi. HD & airbrush options, venue services and customised looks for every function.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Hair Service -->
+      <section id="hair-styling" class="mt-20 space-y-6" aria-labelledby="hair-heading" data-animate>
+        <div class="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <h2 id="hair-heading" class="text-xl font-semibold text-slate-900 sm:text-2xl">Haircuts, Colour & Treatments</h2>
+            <p class="mt-2 max-w-2xl text-sm text-slate-700">
+              From fresh layers for college to full hair makeovers before your shaadi, we keep hair healthy, shiny and manageable.
+            </p>
+          </div>
+          <a href="https://wa.me/918800223215?text=Hi%20My%20Salon%20Professional%2C%20I%20want%20to%20book%20a%20hair%20service" target="_blank" class="rounded-full bg-rose-500 px-4 py-2 text-xs font-semibold text-white shadow-sm shadow-rose-300 hover:bg-rose-600">Book Hair Service</a>
+        </div>
+
+        <div class="grid gap-8 md:grid-cols-[1.5fr,1fr] md:items-start">
+          <div class="space-y-4 text-sm text-slate-700">
+            <p>
+              Your hair frame your face  so the right cut and colour can instantly lift your mood. At My Salon Professional, we focus on achievable, low-maintenance hair that suits your lifestyle, not just trends from Instagram.
+            </p>
+            <p>
+              Whether you want a simple U-cut, layers, global colour, balayage, keratin, smoothening or just a good spa for frizz, our hair experts guide you honestly. We consider your hair history, current condition and future plans (like upcoming weddings or moves) before suggesting anything.
+            </p>
+            <p>
+              Being in East Delhi, our clients deal with pollution, hard water and heat. Our hair services are planned to protect your scalp and strands while still giving you that salon-fresh, bouncy feeling when you step out.
+            </p>
+
+            <div class="grid gap-4 md:grid-cols-2">
+              <div class="rounded-3xl bg-white/90 p-4 shadow-sm shadow-rose-100">
+                <h3 class="text-xs font-semibold text-slate-900">Hair Service Benefits</h3>
+                <ul class="mt-1.5 space-y-1 text-[11px] text-slate-700">
+                  <li> Dry and wet consultation before scissors touch your hair.</li>
+                  <li> Use of reputed colour brands suitable for Indian hair.</li>
+                  <li> Scalp-protect products for chemical services.</li>
+                  <li> After-care plan with easy tips and product suggestions.</li>
+                  <li> Special pricing for students on haircuts and basic colour.</li>
+                </ul>
+              </div>
+              <div class="rounded-3xl bg-white/90 p-4 shadow-sm shadow-rose-100">
+                <h3 class="text-xs font-semibold text-slate-900">Step-by-Step Process</h3>
+                <ol class="mt-1.5 list-decimal space-y-1 pl-4 text-[11px] text-slate-700">
+                  <li>Quick chat about your routine, hair history and inspirations (photos welcome!).</li>
+                  <li>Suggestion of 12 realistic options with pros and cons.</li>
+                  <li>Patch test for colours or treatments, if needed.</li>
+                  <li>Service performed with gentle techniques and minimal tugging.</li>
+                  <li>Styling and mini-lesson on how to recreate the look at home.</li>
+                </ol>
+              </div>
+            </div>
+
+            <div class="grid gap-4 md:grid-cols-2">
+              <div class="rounded-3xl bg-rose-50/90 p-4 text-[11px] text-slate-700 shadow-sm shadow-rose-100">
+                <h3 class="text-xs font-semibold text-slate-900">Indicative Pricing</h3>
+                <ul class="mt-1.5 space-y-1">
+                  <li><strong>Haircuts (Ladies):</strong> from ₹499 (wash & basic blow-dry included)</li>
+                  <li><strong>Global Colour (shoulder length):</strong> from ₹2,999</li>
+                  <li><strong>Balayage / Highlights:</strong> from ₹4,999</li>
+                  <li><strong>Keratin / Smoothening:</strong> from ₹5,999</li>
+                  <li><strong>Hair Spa:</strong> from ₹1,299</li>
+                </ul>
+                <p class="mt-2 text-[10px] text-slate-500">Exact prices may vary by hair length, density and product selection. Visit or WhatsApp a photo for a tailored quote.</p>
+              </div>
+              <div class="rounded-3xl bg-white/90 p-4 text-[11px] text-slate-700 shadow-sm shadow-rose-100">
+                <h3 class="text-xs font-semibold text-slate-900">Related Services</h3>
+                <ul class="mt-1.5 space-y-1">
+                  <li><a href="#bridal-makeup" class="font-semibold text-rose-600">Bridal & occasion styling</a> to match your new hair.</li>
+                  <li><a href="#skin-facials" class="font-semibold text-rose-600">Detan facials</a> for tanned forehead and neck.</li>
+                  <li><a href="#nails-spa" class="font-semibold text-rose-600">Head massage & spa</a> add-ons for deep relaxation.</li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Hair FAQs -->
+            <div class="mt-4 space-y-2">
+              <h3 class="text-xs font-semibold text-slate-900">Hair Service FAQs</h3>
+              <div class="space-y-2">
+                <div class="rounded-2xl bg-white/90 p-3 text-[11px] text-slate-700 shadow-sm shadow-rose-100">
+                  <div class="font-semibold text-slate-900">Will keratin or smoothening damage my hair?</div>
+                  <p class="mt-0.5">Any chemical service needs care. We take a conservative approach, suggest only what your hair can handle and guide you on after-care so results stay healthy.</p>
+                </div>
+                <div class="rounded-2xl bg-white/90 p-3 text-[11px] text-slate-700 shadow-sm shadow-rose-100">
+                  <div class="font-semibold text-slate-900">How often should I get a haircut?</div>
+                  <p class="mt-0.5">For most East Delhi weather and routines, every 1012 weeks is ideal to avoid split ends and maintain shape.</p>
+                </div>
+                <div class="rounded-2xl bg-white/90 p-3 text-[11px] text-slate-700 shadow-sm shadow-rose-100">
+                  <div class="font-semibold text-slate-900">Can I bring reference photos?</div>
+                  <p class="mt-0.5">Absolutely! Photos help us understand your vibe better. Well adapt the look to your face shape and hair type.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-3 flex flex-wrap items-center gap-3">
+              <a href="https://wa.me/918800223215?text=Hi%20My%20Salon%20Professional%2C%20I%20want%20to%20know%20hair%20service%20options" target="_blank" class="rounded-full bg-rose-500 px-6 py-2 text-xs font-semibold text-white shadow-md shadow-rose-300 hover:bg-rose-600">Ask for Hair Consultation</a>
+              <a href="#contact" class="text-[11px] font-semibold text-rose-600 hover:text-rose-700">Call for quick pricing</a>
+            </div>
+          </div>
+
+          <div class="space-y-4">
+            <div class="overflow-hidden rounded-3xl bg-rose-100 shadow-md shadow-rose-200/80">
+              <img src="https://images.pexels.com/photos/3738345/pexels-photo-3738345.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Indian girl getting hair styled" class="h-full w-full object-cover" loading="lazy" />
+            </div>
+            <div class="rounded-3xl bg-white/90 p-4 text-[11px] text-slate-700 shadow-sm shadow-rose-100">
+              <div class="font-semibold text-rose-600">Hair Services SEO Meta</div>
+              <p class="mt-1"><span class="font-semibold">Meta Title:</span> Haircuts & Hair Treatments in East Delhi | My Salon Professional</p>
+              <p class="mt-1"><span class="font-semibold">Meta Description:</span> Get flattering haircuts, global colour, keratin, smoothening and hair spa at My Salon Professional, East Delhi. Gentle techniques and honest hair consultations.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skin & Facials Service -->
+      <section id="skin-facials" class="mt-20 space-y-6" aria-labelledby="skin-heading" data-animate>
+        <div class="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <h2 id="skin-heading" class="text-xl font-semibold text-slate-900 sm:text-2xl">Skin Care, Facials & Pre-Bridal Rituals</h2>
+            <p class="mt-2 max-w-2xl text-sm text-slate-700">
+              Calm down your skin from Delhi dust and stress with facials designed especially for Indian complexions.
+            </p>
+          </div>
+          <a href="https://wa.me/918800223215?text=Hi%20My%20Salon%20Professional%2C%20I%20want%20to%20book%20a%20facial" target="_blank" class="rounded-full bg-rose-500 px-4 py-2 text-xs font-semibold text-white shadow-sm shadow-rose-300 hover:bg-rose-600">Book Facial</a>
+        </div>
+
+        <div class="grid gap-8 md:grid-cols-[1.5fr,1fr] md:items-start">
+          <div class="space-y-4 text-sm text-slate-700">
+            <p>
+              Pollution, hard water and long screen hours can make skin look tired before time. At My Salon Professional, we treat facials as quiet self-care rituals, not rushed add-ons. Lights dim, music softens, and your phone gets a mini break too.
+            </p>
+            <p>
+              Our menu includes detan cleanups, glow facials, hydrating facials, anti-ageing rituals and <strong>pre-bridal skin packages</strong>. Before starting, our skin specialist checks your skin type, sensitivity and current skincare products so we dont overload your skin.
+            </p>
+            <p>
+              We focus on gentle extractions, relaxing massage and targeted masks instead of over-exfoliation. The goal is calm, plump, brighter skin that feels as good the next day as it does when you leave the parlour.
+            </p>
+
+            <div class="grid gap-4 md:grid-cols-2">
+              <div class="rounded-3xl bg-white/90 p-4 shadow-sm shadow-rose-100">
+                <h3 class="text-xs font-semibold text-slate-900">Key Benefits</h3>
+                <ul class="mt-1.5 space-y-1 text-[11px] text-slate-700">
+                  <li> Visible glow and freshness in one sitting.</li>
+                  <li> Deep but gentle cleansing of pores.</li>
+                  <li> Relaxed facial muscles, softer fine lines.</li>
+                  <li> Custom masks for pigmentation, dullness or dryness.</li>
+                  <li> Bridal skin plans starting 36 months before the wedding.</li>
+                </ul>
+              </div>
+              <div class="rounded-3xl bg-white/90 p-4 shadow-sm shadow-rose-100">
+                <h3 class="text-xs font-semibold text-slate-900">Facial Flow</h3>
+                <ol class="mt-1.5 list-decimal space-y-1 pl-4 text-[11px] text-slate-700">
+                  <li>Skin analysis and product patch test (if needed).</li>
+                  <li>Makeup removal and double cleansing.</li>
+                  <li>Exfoliation & steam-based extractions (optional for sensitive skin).</li>
+                  <li>Serum massage, mask therapy and moisturisation.</li>
+                  <li>Sunscreen and after-care advice tailored to your routine.</li>
+                </ol>
+              </div>
+            </div>
+
+            <div class="grid gap-4 md:grid-cols-2">
+              <div class="rounded-3xl bg-rose-50/90 p-4 text-[11px] text-slate-700 shadow-sm shadow-rose-100">
+                <h3 class="text-xs font-semibold text-slate-900">Indicative Pricing</h3>
+                <ul class="mt-1.5 space-y-1">
+                  <li><strong>Cleanup / Detan:</strong> from ₹899</li>
+                  <li><strong>Radiance / Glow Facials:</strong> from ₹1,499</li>
+                  <li><strong>Hydrating / Sensitive Skin Facials:</strong> from ₹1,699</li>
+                  <li><strong>Anti-Ageing Rituals:</strong> from ₹2,199</li>
+                  <li><strong>Pre-Bridal Skin Packages:</strong> curated as per events (WhatsApp for quote)</li>
+                </ul>
+              </div>
+              <div class="rounded-3xl bg-white/90 p-4 text-[11px] text-slate-700 shadow-sm shadow-rose-100">
+                <h3 class="text-xs font-semibold text-slate-900">Pair With</h3>
+                <ul class="mt-1.5 space-y-1">
+                  <li><a href="#bridal-makeup" class="font-semibold text-rose-600">Bridal makeup</a> for flawless application on smooth skin.</li>
+                  <li><a href="#hair-styling" class="font-semibold text-rose-600">Hair spa</a> on the same day for full head-to-toe pampering.</li>
+                  <li><a href="#nails-spa" class="font-semibold text-rose-600">Mani-pedi</a> to complete your pre-function glow.</li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Skin FAQs -->
+            <div class="mt-4 space-y-2">
+              <h3 class="text-xs font-semibold text-slate-900">Skin & Facial FAQs</h3>
+              <div class="space-y-2">
+                <div class="rounded-2xl bg-white/90 p-3 text-[11px] text-slate-700 shadow-sm shadow-rose-100">
+                  <div class="font-semibold text-slate-900">How often should I take a facial?</div>
+                  <p class="mt-0.5">For most skin types, once every 46 weeks is comfortable. For sensitive or acne-prone skin, we plan gentler, customised schedules.</p>
+                </div>
+                <div class="rounded-2xl bg-white/90 p-3 text-[11px] text-slate-700 shadow-sm shadow-rose-100">
+                  <div class="font-semibold text-slate-900">Is facial safe before my wedding?</div>
+                  <p class="mt-0.5">Yes, but timing matters. We usually stop trying anything new 710 days before the main function and switch to only calming treatments.</p>
+                </div>
+                <div class="rounded-2xl bg-white/90 p-3 text-[11px] text-slate-700 shadow-sm shadow-rose-100">
+                  <div class="font-semibold text-slate-900">Do you treat active acne?</div>
+                  <p class="mt-0.5">We handle mild acne with soothing products, but for active, painful acne we prefer to work alongside your dermatologists advice.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-3 flex flex-wrap items-center gap-3">
+              <a href="https://wa.me/918800223215?text=Hi%20My%20Salon%20Professional%2C%20I%20want%20facial%20recommendations" target="_blank" class="rounded-full bg-rose-500 px-6 py-2 text-xs font-semibold text-white shadow-md shadow-rose-300 hover:bg-rose-600">Ask Which Facial is Best for Me</a>
+            </div>
+          </div>
+
+          <div class="space-y-4">
+            <div class="overflow-hidden rounded-3xl bg-rose-100 shadow-md shadow-rose-200/80">
+              <img src="https://images.pexels.com/photos/3738340/pexels-photo-3738340.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Indian woman relaxing during facial" class="h-full w-full object-cover" loading="lazy" />
+            </div>
+            <div class="rounded-3xl bg-white/90 p-4 text-[11px] text-slate-700 shadow-sm shadow-rose-100">
+              <div class="font-semibold text-rose-600">Skin & Facials SEO Meta</div>
+              <p class="mt-1"><span class="font-semibold">Meta Title:</span> Facials & Pre-Bridal Skin Care in East Delhi | My Salon Professional</p>
+              <p class="mt-1"><span class="font-semibold">Meta Description:</span> Book calming facials, detan cleanups and pre-bridal skin packages at My Salon Professional, East Delhi. Gentle, glow-boosting rituals for Indian skin.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Nails & Spa Service -->
+      <section id="nails-spa" class="mt-20 space-y-6" aria-labelledby="nails-heading" data-animate>
+        <div class="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <h2 id="nails-heading" class="text-xl font-semibold text-slate-900 sm:text-2xl">Nails, Mani-Pedi & Relaxing Spa</h2>
+            <p class="mt-2 max-w-2xl text-sm text-slate-700">
+              Soft hands, happy feet and nails that make you smile every time you hold a cup of chai.
+            </p>
+          </div>
+          <a href="https://wa.me/918800223215?text=Hi%20My%20Salon%20Professional%2C%20I%20want%20to%20book%20mani%20pedi" target="_blank" class="rounded-full bg-rose-500 px-4 py-2 text-xs font-semibold text-white shadow-sm shadow-rose-300 hover:bg-rose-600">Book Mani-Pedi</a>
+        </div>
+
+        <div class="grid gap-8 md:grid-cols-[1.5fr,1fr] md:items-start">
+          <div class="space-y-4 text-sm text-slate-700">
+            <p>
+              Our nail and spa corner is where East Delhi girls come to unwind after long office hours, college exams or pre-wedding madness. From classic manicures to detailed nail art, we keep everything hygienic, fun and photo-friendly.
+            </p>
+            <p>
+              We use disposable kits where needed, follow strict sanitisation and spend a few extra minutes on cuticle and heel care so that your hands and feet not only look pretty but also feel genuinely light and relaxed.
+            </p>
+            <p>
+              For brides, we plan nail shades around jewellery, outfits and mehendi colour so everything looks cohesive in photos  whether you prefer classic French, nudes or playful glitter.
+            </p>
+
+            <div class="grid gap-4 md:grid-cols-2">
+              <div class="rounded-3xl bg-white/90 p-4 shadow-sm shadow-rose-100">
+                <h3 class="text-xs font-semibold text-slate-900">Whats Included</h3>
+                <ul class="mt-1.5 space-y-1 text-[11px] text-slate-700">
+                  <li> Nail shaping, cuticle care and buffing.</li>
+                  <li> Exfoliation, mask and massage for hands/feet.</li>
+                  <li> Wide range of classic and gel polish shades.</li>
+                  <li> Trendy nail art, chrome, ombré and glitter options.</li>
+                  <li> Special bridal and extended wear nail packages.</li>
+                </ul>
+              </div>
+              <div class="rounded-3xl bg-white/90 p-4 shadow-sm shadow-rose-100">
+                <h3 class="text-xs font-semibold text-slate-900">Indicative Pricing</h3>
+                <ul class="mt-1.5 space-y-1 text-[11px] text-slate-700">
+                  <li><strong>Classic Manicure / Pedicure:</strong> from ₹699 / ₹899</li>
+                  <li><strong>Spa Mani-Pedi:</strong> from ₹1,499</li>
+                  <li><strong>Gel Polish (hands):</strong> from ₹999</li>
+                  <li><strong>Nail Extensions:</strong> from ₹2,499</li>
+                  <li><strong>Basic Nail Art:</strong> from ₹100 per nail</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="grid gap-4 md:grid-cols-2">
+              <div class="rounded-3xl bg-white/90 p-4 text-[11px] text-slate-700 shadow-sm shadow-rose-100">
+                <h3 class="text-xs font-semibold text-slate-900">Nails & Spa FAQs</h3>
+                <ul class="mt-1.5 space-y-1">
+                  <li><strong>How long do gel nails last?</strong> Usually 23 weeks depending on your routine.</li>
+                  <li><strong>Is it safe in pregnancy?</strong> Basic mani-pedi and polish is usually fine, but share your doctors advice. We can skip strong aromas.</li>
+                  <li><strong>Can I bring nail art references?</strong> Yes, we love them! Well suggest closest options as per your nail shape.</li>
+                </ul>
+              </div>
+              <div class="rounded-3xl bg-rose-50/90 p-4 text-[11px] text-slate-700 shadow-sm shadow-rose-100">
+                <h3 class="text-xs font-semibold text-slate-900">Related Services</h3>
+                <ul class="mt-1.5 space-y-1">
+                  <li><a href="#bridal-makeup" class="font-semibold text-rose-600">Bridal packages</a> with combo offers on nails.</li>
+                  <li><a href="#skin-facials" class="font-semibold text-rose-600">Detan & pedicure combos</a> for summer.</li>
+                  <li><a href="#hair-styling" class="font-semibold text-rose-600">Hair spa</a> to complete your pamper day.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="mt-3 flex flex-wrap items-center gap-3">
+              <a href="https://wa.me/918800223215?text=Hi%20My%20Salon%20Professional%2C%20I%20want%20to%20book%20nail%20art" target="_blank" class="rounded-full bg-rose-500 px-6 py-2 text-xs font-semibold text-white shadow-md shadow-rose-300 hover:bg-rose-600">Send Nail Inspo on WhatsApp</a>
+            </div>
+          </div>
+
+          <div class="space-y-4">
+            <div class="overflow-hidden rounded-3xl bg-rose-100 shadow-md shadow-rose-200/80">
+              <img src="https://images.pexels.com/photos/3738342/pexels-photo-3738342.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Indian girl showing fresh manicure" class="h-full w-full object-cover" loading="lazy" />
+            </div>
+            <div class="rounded-3xl bg-white/90 p-4 text-[11px] text-slate-700 shadow-sm shadow-rose-100">
+              <div class="font-semibold text-rose-600">Nails & Spa SEO Meta</div>
+              <p class="mt-1"><span class="font-semibold">Meta Title:</span> Manicure, Pedicure & Nail Art in East Delhi | My Salon Professional</p>
+              <p class="mt-1"><span class="font-semibold">Meta Description:</span> Enjoy relaxing manicures, pedicures, nail art and spa rituals at My Salon Professional, East Delhi. Hygienic setups, long-lasting gel polish and bridal nail packages.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT PAGE -->
+      <section id="contact" class="mt-20 space-y-8" aria-labelledby="contact-heading" data-animate>
+        <div class="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <h2 id="contact-heading" class="text-xl font-semibold text-slate-900 sm:text-2xl">Contact & Visit Us</h2>
+            <p class="mt-2 max-w-2xl text-sm text-slate-700">
+              Have a quick question or want to check slot availability? Just ping us  we usually reply within <strong>1520 minutes</strong> during working hours.
+            </p>
+          </div>
+          <div class="rounded-full bg-rose-100 px-3 py-1 text-[11px] font-medium text-rose-700">
+            Response time: usually under 20 minutes
+          </div>
+        </div>
+
+        <div class="grid gap-8 md:grid-cols-[1.2fr,1.1fr] md:items-start">
+          <!-- Contact details & form -->
+          <div class="space-y-5">
+            <div class="rounded-3xl bg-white/90 p-4 text-xs text-slate-700 shadow-sm shadow-rose-100">
+              <h3 class="text-sm font-semibold text-slate-900">Quick Contact Details</h3>
+              <div class="mt-2 grid gap-3 sm:grid-cols-2">
+                <div>
+                  <p class="font-semibold text-slate-900">Phone / WhatsApp</p>
+                  <p class="mt-0.5"><a href="tel:+918800223215" class="text-rose-600">+91 88002 23215</a></p>
+                  <p class="mt-0.5"><a href="https://wa.me/918800223215" target="_blank" class="text-rose-600">Chat on WhatsApp</a></p>
+                </div>
+                <div>
+                  <p class="font-semibold text-slate-900">Business Hours</p>
+                  <p class="mt-0.5">Monday  Sunday</p>
+                  <p class="mt-0.5">10:00 AM  8:00 PM</p>
+                  <p class="mt-0.5 text-[11px] text-slate-500">Last appointment usually 7:00 PM</p>
+                </div>
+              </div>
+              <div class="mt-3 grid gap-3 sm:grid-cols-2">
+                <div>
+                  <p class="font-semibold text-slate-900">Email</p>
+                  <p class="mt-0.5"><a href="mailto:mysalonprofessional@gmail.com" class="text-rose-600">mysalonprofessional@gmail.com</a></p>
+                </div>
+                <div>
+                  <p class="font-semibold text-slate-900">Social</p>
+                  <p class="mt-0.5 text-[11px]"><span class="font-semibold">Instagram:</span> @mysalonprofessional</p>
+                  <p class="mt-0.5 text-[11px]"><span class="font-semibold">Google Maps:</span> <a href="https://maps.app.goo.gl/TNTRWBupxWfiTA6L7" target="_blank" class="text-rose-600">View real photos & reviews</a></p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Contact form -->
+            <div class="rounded-3xl bg-rose-50/90 p-4 shadow-sm shadow-rose-100">
+              <h3 class="text-sm font-semibold text-slate-900">Enquiry Form</h3>
+              <p class="mt-1.5 text-xs text-slate-700">Share a few details and well confirm your slot or call back with suggestions.</p>
+
+              <form id="contact-form" class="mt-3 space-y-3 text-xs">
+                <div class="grid gap-3 sm:grid-cols-2">
+                  <div>
+                    <label for="cf-name" class="block text-[11px] font-semibold text-slate-800">Full Name</label>
+                    <input id="cf-name" name="name" type="text" required class="mt-1 w-full rounded-full border border-rose-200 bg-white/90 px-3 py-1.5 text-xs outline-none focus:border-rose-400" />
+                  </div>
+                  <div>
+                    <label for="cf-phone" class="block text-[11px] font-semibold text-slate-800">Mobile Number</label>
+                    <input id="cf-phone" name="phone" type="tel" required class="mt-1 w-full rounded-full border border-rose-200 bg-white/90 px-3 py-1.5 text-xs outline-none focus:border-rose-400" />
+                  </div>
+                </div>
+                <div class="grid gap-3 sm:grid-cols-2">
+                  <div>
+                    <label for="cf-date" class="block text-[11px] font-semibold text-slate-800">Preferred Date</label>
+                    <input id="cf-date" name="date" type="date" class="mt-1 w-full rounded-full border border-rose-200 bg-white/90 px-3 py-1.5 text-xs outline-none focus:border-rose-400" />
+                  </div>
+                  <div>
+                    <label for="cf-time" class="block text-[11px] font-semibold text-slate-800">Preferred Time</label>
+                    <input id="cf-time" name="time" type="time" class="mt-1 w-full rounded-full border border-rose-200 bg-white/90 px-3 py-1.5 text-xs outline-none focus:border-rose-400" />
+                  </div>
+                </div>
+                <div>
+                  <label for="cf-service" class="block text-[11px] font-semibold text-slate-800">Service Interested In</label>
+                  <select id="cf-service" name="service" class="mt-1 w-full rounded-full border border-rose-200 bg-white/90 px-3 py-1.5 text-xs outline-none focus:border-rose-400">
+                    <option>Bridal Makeup</option>
+                    <option>Party / Occasion Makeup</option>
+                    <option>Haircut / Colour / Treatment</option>
+                    <option>Facial / Skin Care</option>
+                    <option>Manicure / Pedicure / Nails</option>
+                    <option>Multiple / Not Sure Yet</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="cf-message" class="block text-[11px] font-semibold text-slate-800">Anything else we should know?</label>
+                  <textarea id="cf-message" name="message" rows="3" class="mt-1 w-full rounded-2xl border border-rose-200 bg-white/90 px-3 py-2 text-xs outline-none focus:border-rose-400" placeholder="Share event date, number of people, budget range or special requests."></textarea>
+                </div>
+                <button type="submit" class="inline-flex items-center rounded-full bg-rose-500 px-5 py-2 text-xs font-semibold text-white shadow-md shadow-rose-300 hover:bg-rose-600">Submit Enquiry</button>
+                <p id="cf-status" class="mt-1 text-[11px] text-emerald-600" style="display: none;">Thank you! Well get back to you shortly during working hours.</p>
+              </form>
+
+              <p class="mt-3 text-[11px] text-slate-500">Fields collected: Full Name, Mobile Number, Preferred Date & Time, Service Interested In and an optional Message so we can offer you the right suggestions quickly.</p>
+            </div>
+
+            <!-- SEO meta for Contact -->
+            <div class="rounded-2xl border border-dashed border-rose-200 bg-rose-50/80 p-4 text-[11px] text-slate-600">
+              <div class="font-semibold text-rose-600">Contact Page SEO Meta</div>
+              <p class="mt-1"><span class="font-semibold">Meta Title:</span> Contact My Salon Professional | East Delhi Ladies Beauty Parlour</p>
+              <p class="mt-1"><span class="font-semibold">Meta Description:</span> Call or WhatsApp My Salon Professional, East Delhi, on +91 88002 23215. View business hours, Google Maps location and send quick salon enquiries online.</p>
+            </div>
+          </div>
+
+          <!-- Map & directions -->
+          <div class="space-y-4">
+            <div class="rounded-3xl bg-white/90 p-4 shadow-sm shadow-rose-100">
+              <h3 class="text-sm font-semibold text-slate-900">Location & Directions</h3>
+              <p class="mt-1.5 text-xs text-slate-700">
+                We are located in East Delhi with easy access from nearby residential colonies, markets and metro connectivity. Use the Google Map below to get exact turn-by-turn directions.
+              </p>
+              <div class="mt-3 overflow-hidden rounded-2xl border border-rose-100">
+                <!-- Embedded Google Map using provided link -->
+                <iframe title="My Salon Professional on Google Maps" src="https://maps.app.goo.gl/TNTRWBupxWfiTA6L7?output=embed" width="100%" height="260" style="border:0;" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+              </div>
+              <p class="mt-2 text-[11px] text-slate-600">
+                Tap on <a href="https://maps.app.goo.gl/TNTRWBupxWfiTA6L7" target="_blank" class="font-semibold text-rose-600">Open in Google Maps</a> to see live reviews, photos, peak hours and the full list of services exactly as shown on our official listing.
+              </p>
+              <p class="mt-1 text-[10px] text-slate-500">Note: Map is powered by Google Maps. Use the Directions button there to navigate straight to our door.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TESTIMONIALS / REVIEWS PAGE -->
+      <section id="reviews-page" class="mt-20 space-y-6" aria-labelledby="reviews-heading" data-animate>
+        <div class="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <h2 id="reviews-heading" class="text-xl font-semibold text-slate-900 sm:text-2xl">Client Reviews & Experiences</h2>
+            <p class="mt-2 max-w-2xl text-sm text-slate-700">
+              A mix of Google-style reviews and heartfelt DMs from our lovely clients across East Delhi.
+            </p>
+          </div>
+        </div>
+
+        <div class="grid gap-4 md:grid-cols-2">
+          <!-- 1 -->
+          <article class="flex flex-col rounded-3xl bg-white/95 p-4 shadow-sm shadow-rose-100">
+            <div class="mb-2 flex items-center gap-3">
+              <img src="https://images.pexels.com/photos/4158294/pexels-photo-4158294.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Indian woman" class="h-9 w-9 rounded-full object-cover" loading="lazy" />
+              <div>
+                <div class="text-xs font-semibold text-slate-900">Ananya Verma</div>
+                <div class="text-[10px] text-slate-600">Pre-Bridal Package</div>
+              </div>
+              <div class="ml-auto rounded-full bg-amber-50 px-2 py-0.5 text-[10px] font-semibold text-amber-700">5.0 ★</div>
+            </div>
+            <p class="text-xs text-slate-700">
+              "Maine pura pre-bridal yahin se karwaya  facials, waxing, mani-pedi, sab. Har visit pe staff yaad rakhta tha ki last time kya kiya tha. Shaadi wale din skin itni smooth thi ki foundation bilkul melt ho gaya. Truly East Delhi best parlour experience."
+            </p>
+          </article>
+
+          <!-- 2 -->
+          <article class="flex flex-col rounded-3xl bg-white/95 p-4 shadow-sm shadow-rose-100">
+            <div class="mb-2 flex items-center gap-3">
+              <img src="https://images.pexels.com/photos/4158291/pexels-photo-4158291.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Indian woman" class="h-9 w-9 rounded-full object-cover" loading="lazy" />
+              <div>
+                <div class="text-xs font-semibold text-slate-900">Megha Sood</div>
+                <div class="text-[10px] text-slate-600">Keratin & Colour</div>
+              </div>
+              <div class="ml-auto rounded-full bg-amber-50 px-2 py-0.5 text-[10px] font-semibold text-amber-700">4.9 ★</div>
+            </div>
+            <p class="text-xs text-slate-700">
+              "Mera hair bohot frizzy tha, baarish mein toh bas poof ho jata tha. Yahan se keratin karwaya, detail mein samjhaya ki kya karein, kya avoid karein. Ab almost 4 months ho gaye, still manageable hai. Staff bilkul pushy nahi, genuine advice dete hain."
+            </p>
+          </article>
+
+          <!-- 3 -->
+          <article class="flex flex-col rounded-3xl bg-white/95 p-4 shadow-sm shadow-rose-100">
+            <div class="mb-2 flex items-center gap-3">
+              <img src="https://images.pexels.com/photos/4158296/pexels-photo-4158296.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Indian woman" class="h-9 w-9 rounded-full object-cover" loading="lazy" />
+              <div>
+                <div class="text-xs font-semibold text-slate-900">Shalini Mishra</div>
+                <div class="text-[10px] text-slate-600">Party Makeup</div>
+              </div>
+              <div class="ml-auto rounded-full bg-amber-50 px-2 py-0.5 text-[10px] font-semibold text-amber-700">4.7 ★</div>
+            </div>
+            <p class="text-xs text-slate-700">
+              "Main heavy makeup bilkul nahi pasand karti, isliye clearly bola tha 'no cakey base please'. Artist ne itna natural finish diya ki friends ne socha maine sirf facial karwaya hai. Eye makeup subtle but glamorous tha. Definitely fir se aaungi."
+            </p>
+          </article>
+
+          <!-- 4 -->
+          <article class="flex flex-col rounded-3xl bg-white/95 p-4 shadow-sm shadow-rose-100">
+            <div class="mb-2 flex items-center gap-3">
+              <img src="https://images.pexels.com/photos/4158295/pexels-photo-4158295.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Indian woman" class="h-9 w-9 rounded-full object-cover" loading="lazy" />
+              <div>
+                <div class="text-xs font-semibold text-slate-900">Ritu Chawla</div>
+                <div class="text-[10px] text-slate-600">Facial & Waxing</div>
+              </div>
+              <div class="ml-auto rounded-full bg-amber-50 px-2 py-0.5 text-[10px] font-semibold text-amber-700">4.8 ★</div>
+            </div>
+            <p class="text-xs text-slate-700">
+              "Bahut saare parlours try kiye the East Delhi mein, but yahan ka vibe alag hi hai. Light pink interior, soft music, koi loud baatein nahi. Waxing bhi bohot gentle thi, aur facial ke baad redness bhi nahi hui. Mummy ko bhi yahin laane wali hoon."
+            </p>
+          </article>
+
+          <!-- 5 -->
+          <article class="flex flex-col rounded-3xl bg-white/95 p-4 shadow-sm shadow-rose-100">
+            <div class="mb-2 flex items-center gap-3">
+              <img src="https://images.pexels.com/photos/4158297/pexels-photo-4158297.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Indian woman" class="h-9 w-9 rounded-full object-cover" loading="lazy" />
+              <div>
+                <div class="text-xs font-semibold text-slate-900">Divya Jain</div>
+                <div class="text-[10px] text-slate-600">Nail Extensions</div>
+              </div>
+              <div class="ml-auto rounded-full bg-amber-50 px-2 py-0.5 text-[10px] font-semibold text-amber-700">5.0 ★</div>
+            </div>
+            <p class="text-xs text-slate-700">
+              "Nail art ke liye specially aayi thi aur bilkul disappointment nahi hua. Jo Pinterest design dikhaya tha, uska almost same replica bana diya. 3 weeks tak bhi nails chip nahi hue. Hygiene bhi on point, sab tools sanitize hote hue dekhe."
+            </p>
+          </article>
+
+          <!-- 6 -->
+          <article class="flex flex-col rounded-3xl bg-white/95 p-4 shadow-sm shadow-rose-100">
+            <div class="mb-2 flex items-center gap-3">
+              <img src="https://images.pexels.com/photos/4158298/pexels-photo-4158298.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Indian woman" class="h-9 w-9 rounded-full object-cover" loading="lazy" />
+              <div>
+                <div class="text-xs font-semibold text-slate-900">Muskaan Qureshi</div>
+                <div class="text-[10px] text-slate-600">College Haircut</div>
+              </div>
+              <div class="ml-auto rounded-full bg-amber-50 px-2 py-0.5 text-[10px] font-semibold text-amber-700">4.6 ★</div>
+            </div>
+            <p class="text-xs text-slate-700">
+              "First time solo parlour visit thi meri, thoda awkward feel ho raha tha. But yahan sab didis itni friendly hain ki bilkul comfort aa gaya. Layer cut bohot cute bana, friends ne next day hi pooch liya address. Student budget ke hisaab se bhi theek price hai."
+            </p>
+          </article>
+
+          <!-- 7 -->
+          <article class="flex flex-col rounded-3xl bg-white/95 p-4 shadow-sm shadow-rose-100">
+            <div class="mb-2 flex items-center gap-3">
+              <img src="https://images.pexels.com/photos/4158299/pexels-photo-4158299.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Indian woman" class="h-9 w-9 rounded-full object-cover" loading="lazy" />
+              <div>
+                <div class="text-xs font-semibold text-slate-900">Pooja Yadav</div>
+                <div class="text-[10px] text-slate-600">Bridal + Family Makeup</div>
+              </div>
+              <div class="ml-auto rounded-full bg-amber-50 px-2 py-0.5 text-[10px] font-semibold text-amber-700">5.0 ★</div>
+            </div>
+            <p class="text-xs text-slate-700">
+              "Meri aur meri saari cousins ki shaadi ke functions ka makeup yahin se hua. Team time se aayi, sab ke looks alag-alag the, koi copy paste nahi. Sabko lag raha tha humne kisi 5-star salon se कराया hai, but price bilkul reasonable tha."
+            </p>
+          </article>
+
+          <!-- 8 -->
+          <article class="flex flex-col rounded-3xl bg-white/95 p-4 shadow-sm shadow-rose-100">
+            <div class="mb-2 flex items-center gap-3">
+              <img src="https://images.pexels.com/photos/4158300/pexels-photo-4158300.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Indian woman" class="h-9 w-9 rounded-full object-cover" loading="lazy" />
+              <div>
+                <div class="text-xs font-semibold text-slate-900">Kritika Malhotra</div>
+                <div class="text-[10px] text-slate-600">Regular Grooming</div>
+              </div>
+              <div class="ml-auto rounded-full bg-amber-50 px-2 py-0.5 text-[10px] font-semibold text-amber-700">4.8 ★</div>
+            </div>
+            <p class="text-xs text-slate-700">
+              "Ye mera go-to parlour ban chuka hai brows, upper lips, waxing sab ke liye. Sabse acchi baat, yahan koi force nahi karta extra services lene ko. Simple, clean, soft colour theme aur polite staff. East Delhi mein rare combo milta hai aisa."
+            </p>
+          </article>
+
+          <!-- 9 -->
+          <article class="flex flex-col rounded-3xl bg-white/95 p-4 shadow-sm shadow-rose-100">
+            <div class="mb-2 flex items-center gap-3">
+              <img src="https://images.pexels.com/photos/4158301/pexels-photo-4158301.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Indian woman" class="h-9 w-9 rounded-full object-cover" loading="lazy" />
+              <div>
+                <div class="text-xs font-semibold text-slate-900">Tanya Bansal</div>
+                <div class="text-[10px] text-slate-600">Office Party Look</div>
+              </div>
+              <div class="ml-auto rounded-full bg-amber-50 px-2 py-0.5 text-[10px] font-semibold text-amber-700">4.9 ★</div>
+            </div>
+            <p class="text-xs text-slate-700">
+              "Office party ke liye subtle glam chahiye tha, jahan main professional bhi lagoon aur party ready bhi. Inhone exactly wahi balance create kiya. Base itna skin-like tha ki logon ko laga maine sirf good skin days enjoy kar rahi hoon."
+            </p>
+          </article>
+
+          <!-- 10 -->
+          <article class="flex flex-col rounded-3xl bg-white/95 p-4 shadow-sm shadow-rose-100">
+            <div class="mb-2 flex items-center gap-3">
+              <img src="https://images.pexels.com/photos/4158302/pexels-photo-4158302.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Indian woman" class="h-9 w-9 rounded-full object-cover" loading="lazy" />
+              <div>
+                <div class="text-xs font-semibold text-slate-900">Sakshi Rao</div>
+                <div class="text-[10px] text-slate-600">Facial & Head Massage</div>
+              </div>
+              <div class="ml-auto rounded-full bg-amber-50 px-2 py-0.5 text-[10px] font-semibold text-amber-700">5.0 ★</div>
+            </div>
+            <p class="text-xs text-slate-700">
+              "IT job ki tension ke baad Sunday ko yahan ka facial + head massage combo literally therapy jaisa lagta hai. Light fragrance, dim lights, koi unnecessary gossip nahi. Bas main, music aur relaxation. Dil se recommend karti hoon."
+            </p>
+          </article>
+        </div>
+
+        <!-- SEO meta for Testimonials -->
+        <div class="mt-6 rounded-2xl border border-dashed border-rose-200 bg-rose-50/80 p-4 text-[11px] text-slate-600">
+          <div class="font-semibold text-rose-600">Testimonials Page SEO Meta</div>
+          <p class="mt-1"><span class="font-semibold">Meta Title:</span> Client Reviews of My Salon Professional | East Delhi Best Parlour</p>
+          <p class="mt-1"><span class="font-semibold">Meta Description:</span> Read real client reviews of My Salon Professional, East Delhi. See why brides, students and working women call us their favourite ladies beauty parlour.</p>
+        </div>
+      </section>
+
+      <!-- BLOG IDEAS -->
+      <section id="blog" class="mt-20 space-y-6" aria-labelledby="blog-heading" data-animate>
+        <div class="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <h2 id="blog-heading" class="text-xl font-semibold text-slate-900 sm:text-2xl">Blog Ideas for My Salon Professional</h2>
+            <p class="mt-2 max-w-2xl text-sm text-slate-700">
+              Future content topics that can help you rank as the <strong>East Delhi best parlour</strong> and answer your clients top questions.
+            </p>
+          </div>
+        </div>
+
+        <div class="grid gap-6 md:grid-cols-2">
+          <div class="space-y-3 rounded-3xl bg-white/90 p-4 text-xs text-slate-700 shadow-sm shadow-rose-100">
+            <h3 class="text-sm font-semibold text-slate-900">10 Blog Post Title Ideas</h3>
+            <ol class="mt-1.5 list-decimal space-y-1 pl-4">
+              <li>5 Reasons My Salon Professional is the East Delhi Best Parlour for Bridal Makeup</li>
+              <li>College-Ready Hairstyles for East Delhi Girls that Take Under 15 Minutes</li>
+              <li>Pre-Bridal Skin Care Checklist: When to Start Before Your Shaadi</li>
+              <li>Keratin vs Smoothening: Which is Better for Delhis Humid Weather?</li>
+              <li>How to Choose the Right Facial for Indian Skin in East Delhi</li>
+              <li>Top Nail Art Trends East Delhi Brides are Loving This Season</li>
+              <li>What to Ask Your Makeup Artist Before Booking Your Bridal Package</li>
+              <li>Simple Grooming Routine for Busy Working Women in East Delhi</li>
+              <li>How to Maintain Hair Colour So It Lasts Longer in Delhi Pollution</li>
+              <li>Budget-Friendly Pamper Day Ideas at My Salon Professional</li>
+            </ol>
+          </div>
+
+          <div class="space-y-4 rounded-3xl bg-rose-50/90 p-4 text-xs text-slate-700 shadow-sm shadow-rose-100">
+            <h3 class="text-sm font-semibold text-slate-900">Outlines for Top 3 Posts</h3>
+
+            <div>
+              <p class="font-semibold text-slate-900">1. 5 Reasons My Salon Professional is the East Delhi Best Parlour for Bridal Makeup</p>
+              <ul class="mt-1 list-disc space-y-1 pl-4">
+                <li>Intro: Why choosing the right bridal artist matters in East Delhi.</li>
+                <li>Reason 1: Soft, timeless bridal looks with real bride photos.</li>
+                <li>Reason 2: Trial process, customised plans and no last-minute rush.</li>
+                <li>Reason 3: Hygiene, product quality and skin-safe practices.</li>
+                <li>Reason 4: Location benefits and Google Maps reviews.</li>
+                <li>Reason 5: Transparent pricing and combo packages.</li>
+                <li>CTA linking to <a href="#bridal-makeup" class="font-semibold text-rose-600">Bridal Makeup section</a> and <a href="#contact" class="font-semibold text-rose-600">Contact</a>.</li>
+              </ul>
+            </div>
+
+            <div>
+              <p class="font-semibold text-slate-900">2. College-Ready Hairstyles for East Delhi Girls that Take Under 15 Minutes</p>
+              <ul class="mt-1 list-disc space-y-1 pl-4">
+                <li>Intro: Busy college schedules, Delhi heat and frizz.</li>
+                <li>Breakdown of 45 simple hairstyles with step photos.</li>
+                <li>Product tips for sweat-proof yet soft looks.</li>
+                <li>When to visit <a href="#hair-styling" class="font-semibold text-rose-600">the salon for trims and treatments</a>.</li>
+                <li>CTA for student discount days, linking to <a href="#contact" class="font-semibold text-rose-600">Contact</a>.</li>
+              </ul>
+            </div>
+
+            <div>
+              <p class="font-semibold text-slate-900">3. Pre-Bridal Skin Care Checklist: When to Start Before Your Shaadi</p>
+              <ul class="mt-1 list-disc space-y-1 pl-4">
+                <li>Intro: Common mistakes brides make with last-minute facials.</li>
+                <li>3-month timeline: facials, hair removal, nails and trials.</li>
+                <li>What to avoid in the last 7 days before events.</li>
+                <li>Internal links to <a href="#skin-facials" class="font-semibold text-rose-600">Skin & Facials</a> and <a href="#bridal-makeup" class="font-semibold text-rose-600">Bridal Makeup</a>.
+                </li>
+                <li>End with CTA linking to <a href="#contact" class="font-semibold text-rose-600">book a pre-bridal consultation</a>.</li>
+              </ul>
+            </div>
+
+            <div class="rounded-2xl bg-white/80 p-3 text-[11px] text-slate-700">
+              <p class="font-semibold text-rose-600">Internal Linking Suggestions</p>
+              <ul class="mt-1 list-disc space-y-1 pl-4">
+                <li>From every bridal or pre-bridal blog, link the phrase East Delhi best parlour to the <a href="#home" class="font-semibold text-rose-600">Home hero section</a>.</li>
+                <li>Link service names like bridal makeup or hair spa to their detailed sections on this page.</li>
+                <li>End each blog with a strong CTA linking to the <a href="#contact" class="font-semibold text-rose-600">Contact</a> and <a href="#services" class="font-semibold text-rose-600">Services overview</a>.</li>
+              </ul>
+            </div>
+
+            <!-- Blog SEO Meta -->
+            <div class="rounded-2xl border border-dashed border-rose-200 bg-white/80 p-3 text-[11px] text-slate-600">
+              <div class="font-semibold text-rose-600">Blog SEO Meta</div>
+              <p class="mt-1"><span class="font-semibold">Meta Title:</span> Beauty Blog by My Salon Professional | Tips for East Delhi Girls</p>
+              <p class="mt-1"><span class="font-semibold">Meta Description:</span> Explore beauty tips, bridal guides and hair-care advice from My Salon Professional, East Delhis best parlour for girls and women.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="border-t border-rose-100 bg-rose-50/80 py-6 text-[11px] text-slate-700">
+      <div class="mx-auto flex max-w-6xl flex-col gap-4 px-4 sm:flex-row sm:items-center sm:justify-between">
+        <div class="space-y-1">
+          <div class="flex items-center gap-2">
+            <div class="flex h-7 w-7 items-center justify-center rounded-2xl bg-gradient-to-br from-rose-500 to-pink-400 text-[10px] font-semibold text-white shadow-md shadow-rose-300/60">MS</div>
+            <div>
+              <p class="text-xs font-semibold text-slate-900">My Salon Professional</p>
+              <p class="text-[10px] text-rose-600">Soft, modern beauty parlour for girls & women in East Delhi.</p>
+            </div>
+          </div>
+          <p class="max-w-md text-[10px] text-slate-600">
+            Subtle glam, hygienic services and a calm, light-pink studio ambience that wont give you a headache after a long day.
+          </p>
+        </div>
+        <div class="flex flex-wrap items-center gap-4">
+          <div class="space-x-3">
+            <a href="#home" class="hover:text-rose-600">Home</a>
+            <a href="#services" class="hover:text-rose-600">Services</a>
+            <a href="#contact" class="hover:text-rose-600">Contact</a>
+          </div>
+          <p class="text-[10px] text-slate-500">
+            Optimised for local search: <span class="font-semibold text-rose-600">East Delhi best parlour</span> for girls & women.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/918800223215?text=Hi%20My%20Salon%20Professional%2C%20I%20want%20to%20book%20an%20appointment" target="_blank" class="whatsapp-fab flex h-12 w-12 items-center justify-center rounded-full bg-emerald-500 text-white shadow-lg shadow-emerald-400/60">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="h-6 w-6 fill-current">
+        <path d="M20.52 3.48A11.78 11.78 0 0 0 12.04 0C5.74 0 .6 5.14.6 11.44c0 2.01.53 3.97 1.53 5.7L0 24l6.05-2.02a11.4 11.4 0 0 0 5.98 1.64h.01c6.3 0 11.44-5.14 11.44-11.44 0-3.05-1.19-5.92-3.46-8.1zM12.04 21.3a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.59 1.2 1.17-3.5-.24-.36a9.87 9.87 0 0 1-1.53-5.31c0-5.45 4.44-9.9 9.9-9.9 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.9 6.99c0 5.45-4.44 9.9-9.9 9.9zm5.44-7.4c-.3-.15-1.77-.87-2.05-.97-.28-.1-.48-.15-.68.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.47-.89-.79-1.5-1.77-1.68-2.07-.18-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.38-.03-.53-.08-.15-.68-1.63-.93-2.24-.24-.57-.48-.49-.68-.5h-.58c-.2 0-.53.08-.8.38-.27.3-1.05 1.02-1.05 2.48 0 1.46 1.08 2.87 1.23 3.07.15.2 2.13 3.26 5.16 4.57.72.31 1.28.5 1.72.64.72.23 1.38.2 1.9.12.58-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z" />
+      </svg>
+    </a>
+  </div>
+
+  <script>
+    // Simple on-scroll animation
+    const animatedSections = document.querySelectorAll('[data-animate]');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('animate-fade-in-up');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, {
+      threshold: 0.12
+    });
+
+    animatedSections.forEach((section) => {
+      observer.observe(section);
+    });
+
+    // Mobile menu toggle
+    const menuBtn = document.getElementById('menu-btn');
+    const menuClose = document.getElementById('menu-close');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    function openMenu() {
+      mobileMenu.classList.remove('hidden');
+      document.body.classList.add('mobile-menu-open');
+    }
+
+    function closeMenu() {
+      mobileMenu.classList.add('hidden');
+      document.body.classList.remove('mobile-menu-open');
+    }
+
+    if (menuBtn) menuBtn.addEventListener('click', openMenu);
+    if (menuClose) menuClose.addEventListener('click', closeMenu);
+
+    // Close mobile menu on nav click
+    mobileMenu.querySelectorAll('a[href^="#"]').forEach((link) => {
+      link.addEventListener('click', () => {
+        closeMenu();
+      });
+    });
+
+    // Hero slider
+    const heroSlides = document.querySelectorAll('[data-hero-slide]');
+    const heroDots = document.querySelectorAll('[data-hero-dot]');
+    const heroPrev = document.getElementById('hero-prev');
+    const heroNext = document.getElementById('hero-next');
+    let currentSlide = 0;
+    let heroInterval;
+
+    function setSlide(index) {
+      heroSlides.forEach((slide) => slide.classList.remove('active'));
+      heroDots.forEach((dot) => dot.classList.remove('active'));
+      currentSlide = index;
+      heroSlides[currentSlide].classList.add('active');
+      heroDots[currentSlide].classList.add('active');
+    }
+
+    function nextSlide() {
+      const next = (currentSlide + 1) % heroSlides.length;
+      setSlide(next);
+    }
+
+    function prevSlide() {
+      const prev = (currentSlide - 1 + heroSlides.length) % heroSlides.length;
+      setSlide(prev);
+    }
+
+    function startHeroAutoPlay() {
+      heroInterval = setInterval(nextSlide, 6000);
+    }
+
+    function stopHeroAutoPlay() {
+      if (heroInterval) clearInterval(heroInterval);
+    }
+
+    if (heroDots.length) {
+      heroDots.forEach((dot) => {
+        dot.addEventListener('click', () => {
+          const index = parseInt(dot.getAttribute('data-hero-dot'), 10);
+          setSlide(index);
+          stopHeroAutoPlay();
+          startHeroAutoPlay();
+        });
+      });
+    }
+
+    if (heroNext) {
+      heroNext.addEventListener('click', () => {
+        nextSlide();
+        stopHeroAutoPlay();
+        startHeroAutoPlay();
+      });
+    }
+
+    if (heroPrev) {
+      heroPrev.addEventListener('click', () => {
+        prevSlide();
+        stopHeroAutoPlay();
+        startHeroAutoPlay();
+      });
+    }
+
+    if (heroSlides.length) {
+      startHeroAutoPlay();
+    }
+
+    // Contact form handler (front-end only)
+    const contactForm = document.getElementById('contact-form');
+    const cfStatus = document.getElementById('cf-status');
+
+    if (contactForm) {
+      contactForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (cfStatus) {
+          cfStatus.style.display = 'block';
+        }
+        contactForm.reset();
+      });
+    }
+  </script>
+</body>
+</html>
